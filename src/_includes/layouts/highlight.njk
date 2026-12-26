@@ -1,0 +1,44 @@
+{% extends "layouts/base.njk" %}
+
+{% block content %}
+  <article class="highlight">
+    <div class="highlight__heading">
+      {% for seasonPage in collections.seasonPages %}
+        {% if seasonPage.data.season == season %}
+          <a class="back-link" href="{{ seasonPage.url | url }}">← Back to {{ seasonPage.data.title }}</a>
+        {% endif %}
+      {% endfor %}
+      <p class="eyebrow">{{ category }} <span aria-hidden="true">·</span> {{ date | dateDisplay }}</p>
+      <h1>{{ title }}</h1>
+      <p class="highlight__description">{{ description }}</p>
+    </div>
+
+    <figure class="highlight__cover">
+      <img src="{{ cover | url }}" alt="{{ coverAlt }}">
+      <figcaption>{{ coverAlt }}</figcaption>
+    </figure>
+
+    <div class="prose highlight__prose">{{ content | safe }}</div>
+
+    {% if gallery and gallery.length %}
+      <div class="photo-gallery" aria-label="More photographs">
+        {% for photo in gallery %}
+          <figure>
+            <img src="{{ photo.src | url }}" alt="{{ photo.alt }}">
+            <figcaption>{{ photo.alt }}</figcaption>
+          </figure>
+        {% endfor %}
+      </div>
+    {% endif %}
+
+    {% if tags %}
+      <ul class="tag-list" aria-label="Tags">
+        {% for tag in tags %}
+          {% if tag != "highlights" %}
+            <li>{{ tag }}</li>
+          {% endif %}
+        {% endfor %}
+      </ul>
+    {% endif %}
+  </article>
+{% endblock %}

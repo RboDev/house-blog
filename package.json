@@ -1,0 +1,16 @@
+{
+  "name": "our-little-house",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A seasonal photo journal built with Eleventy",
+  "scripts": {
+    "start": "eleventy --serve",
+    "build": "eleventy"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "devDependencies": {
+    "@11ty/eleventy": "^3.2.0"
+  }
+}

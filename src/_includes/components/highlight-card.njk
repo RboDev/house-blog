@@ -1,0 +1,15 @@
+<article class="highlight-card">
+  <a class="highlight-card__link" href="{{ highlight.url | url }}">
+    <img
+      class="highlight-card__image"
+      src="{{ highlight.data.cover | url }}"
+      alt="{{ highlight.data.coverAlt }}"
+      loading="lazy">
+    <div class="highlight-card__body">
+      <p class="highlight-card__meta">{{ highlight.data.date | dateDisplay }} <span aria-hidden="true">·</span> {{ highlight.data.category }}</p>
+      <h3>{{ highlight.data.title }}</h3>
+      <p>{{ highlight.data.description }}</p>
+      <span class="text-link">Read the story <span aria-hidden="true">→</span></span>
+    </div>
+  </a>
+</article>

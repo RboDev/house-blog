@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 820" role="img" aria-labelledby="title desc">
+  <title id="title">Vegetable garden illustration placeholder</title>
+  <desc id="desc">Illustrated rows of vegetables, marked as a photo placeholder.</desc>
+  <defs>
+    <linearGradient id="bg" x2="0" y2="1">
+      <stop stop-color="#dce7dc"/>
+      <stop offset="1" stop-color="#f1e7d6"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="820" fill="url(#bg)"/>
+  <circle cx="970" cy="165" r="68" fill="#f5dfa9"/>
+  <path d="M0 475 Q320 405 610 470 T1200 440 V820 H0Z" fill="#a7b392"/>
+  <path d="M0 590 Q350 490 670 600 T1200 540 V820 H0Z" fill="#806f58"/>
+  <g fill="none" stroke="#d4c29c" stroke-width="45">
+    <path d="M115 820 Q250 600 340 525"/><path d="M460 820 Q540 610 620 505"/>
+    <path d="M800 820 Q840 625 920 485"/>
+  </g>
+  <g fill="#68805d">
+    <path d="M250 590 Q185 480 265 430 Q345 490 290 590Z"/><path d="M550 575 Q500 455 590 410 Q665 490 600 580Z"/>
+    <path d="M865 560 Q800 440 890 390 Q980 470 915 565Z"/>
+  </g>
+  <g fill="#c87659">
+    <circle cx="420" cy="600" r="48"/><circle cx="735" cy="565" r="43"/><circle cx="1030" cy="620" r="50"/>
+  </g>
+  <rect x="36" y="735" width="395" height="52" rx="4" fill="#fffefa" fill-opacity=".94"/>
+  <text x="58" y="770" fill="#354b3a" font-family="Arial, sans-serif" font-size="22" letter-spacing="2">PHOTO PLACEHOLDER</text>
+</svg>

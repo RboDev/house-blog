@@ -1,0 +1,22 @@
+{% extends "layouts/base.njk" %}
+
+{% block content %}
+  <header class="page-intro">
+    <p class="eyebrow">A chapter in our story</p>
+    <h1>{{ title }}</h1>
+    <div class="prose">{{ content | safe }}</div>
+  </header>
+
+  <section class="section season-entries" aria-label="Season highlights">
+    {% set hasHighlights = false %}
+    {% for highlight in collections.highlights %}
+      {% if highlight.data.season == season %}
+        {% set hasHighlights = true %}
+        {% include "components/highlight-card.njk" %}
+      {% endif %}
+    {% endfor %}
+    {% if not hasHighlights %}
+      <p class="quiet-note">Highlights for this season will appear here.</p>
+    {% endif %}
+  </section>
+{% endblock %}

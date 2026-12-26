@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 820" role="img" aria-labelledby="title desc">
+  <title id="title">Seedling illustration placeholder</title>
+  <desc id="desc">A young seedling growing in a garden bed, marked as a photo placeholder.</desc>
+  <rect width="1200" height="820" fill="#e3eadf"/>
+  <path d="M0 575 Q300 505 600 570 T1200 550 V820 H0Z" fill="#9cab86"/>
+  <path d="M0 670 Q300 595 600 670 T1200 640 V820 H0Z" fill="#806f58"/>
+  <path d="M600 635 Q585 470 605 315" fill="none" stroke="#526a4e" stroke-width="18" stroke-linecap="round"/>
+  <path d="M598 460 Q410 420 405 300 Q535 280 606 430Z" fill="#718965"/>
+  <path d="M608 390 Q650 235 815 250 Q820 385 615 425Z" fill="#8da17a"/>
+  <rect x="36" y="735" width="395" height="52" rx="4" fill="#fffefa" fill-opacity=".94"/>
+  <text x="58" y="770" fill="#354b3a" font-family="Arial, sans-serif" font-size="22" letter-spacing="2">PHOTO PLACEHOLDER</text>
+</svg>

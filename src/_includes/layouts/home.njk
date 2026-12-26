@@ -1,0 +1,48 @@
+{% extends "layouts/base.njk" %}
+
+{% block content %}
+  <section class="hero">
+    <div class="hero__copy">
+      <p class="eyebrow">{{ site.tagline }}</p>
+      <h1>{{ title }}</h1>
+      <div class="prose hero__intro">{{ content | safe }}</div>
+      {% if collections.seasonPages.length %}
+        <a class="button-link" href="{{ collections.seasonPages[0].url | url }}">Explore the seasons</a>
+      {% endif %}
+    </div>
+    <div class="hero__image-wrap">
+      <img
+        class="hero__image"
+        src="{{ '/assets/images/hero-placeholder.svg' | url }}"
+        alt="Illustrated placeholder landscape; replace with a photograph of your home or garden">
+      <span class="image-note">Illustration placeholder — add your photograph</span>
+    </div>
+  </section>
+
+  <section class="section section--featured" aria-labelledby="featured-heading">
+    <div class="section-heading">
+      <div>
+        <p class="eyebrow">Little moments, remembered</p>
+        <h2 id="featured-heading">From the journal</h2>
+      </div>
+    </div>
+    {% if collections.featuredHighlights.length %}
+      <div class="card-grid">
+        {% for highlight in collections.featuredHighlights %}
+          {% include "components/highlight-card.njk" %}
+        {% endfor %}
+      </div>
+    {% else %}
+      <p class="quiet-note">Choose a highlight as featured to share it here.</p>
+    {% endif %}
+  </section>
+
+  <section class="season-callout">
+    <p class="eyebrow">The beginning</p>
+    <h2>Every home has a story.</h2>
+    <p>Follow the garden, the projects, and the small changes as the years unfold.</p>
+    {% if collections.seasonPages.length %}
+      <a class="text-link" href="{{ collections.seasonPages[0].url | url }}">Read {{ collections.seasonPages[0].data.title }} <span aria-hidden="true">→</span></a>
+    {% endif %}
+  </section>
+{% endblock %}

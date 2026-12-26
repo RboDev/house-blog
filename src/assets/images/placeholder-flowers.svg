@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 820" role="img" aria-labelledby="title desc">
+  <title id="title">Spring flower illustration placeholder</title>
+  <desc id="desc">Illustrated spring flowers in a garden, marked as a photo placeholder.</desc>
+  <defs>
+    <linearGradient id="bg" x2="0" y2="1">
+      <stop stop-color="#dce8dc"/>
+      <stop offset="1" stop-color="#f3eadb"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="820" fill="url(#bg)"/>
+  <path d="M0 585 Q250 480 480 575 T930 560 T1200 545 V820 H0Z" fill="#9baa82"/>
+  <path d="M0 680 Q300 590 610 685 T1200 640 V820 H0Z" fill="#708568"/>
+  <g stroke="#526a4e" stroke-width="12" stroke-linecap="round">
+    <path d="M285 650 Q275 470 330 295"/><path d="M570 700 Q550 480 595 240"/>
+    <path d="M880 650 Q850 440 920 310"/>
+  </g>
+  <g fill="#fff8e8">
+    <ellipse cx="330" cy="260" rx="32" ry="62"/><ellipse cx="330" cy="260" rx="32" ry="62" transform="rotate(72 330 260)"/>
+    <ellipse cx="595" cy="205" rx="34" ry="66"/><ellipse cx="595" cy="205" rx="34" ry="66" transform="rotate(72 595 205)"/>
+    <ellipse cx="920" cy="275" rx="31" ry="60"/><ellipse cx="920" cy="275" rx="31" ry="60" transform="rotate(72 920 275)"/>
+  </g>
+  <g fill="#e6bc65">
+    <circle cx="330" cy="260" r="23"/><circle cx="595" cy="205" r="24"/><circle cx="920" cy="275" r="22"/>
+  </g>
+  <rect x="36" y="735" width="395" height="52" rx="4" fill="#fffefa" fill-opacity=".94"/>
+  <text x="58" y="770" fill="#354b3a" font-family="Arial, sans-serif" font-size="22" letter-spacing="2">PHOTO PLACEHOLDER</text>
+</svg>
