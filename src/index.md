@@ -1,6 +1,6 @@
 ---
 layout: layouts/home.njk
-title: Our Little House
+title: House and Seasons
 description: A photo journal of flowers, harvests, house projects, and the seasons in between.
 ---
 
